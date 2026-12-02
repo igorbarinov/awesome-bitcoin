@@ -205,6 +205,7 @@ A curated list of bitcoin services and tools for software developers
 * [BitcoinABE](https://github.com/bitcoin-abe/bitcoin-abe) - Abe: block browser for Bitcoin and similar currencies.
 * [Chaingraph](https://github.com/bitauth/chaingraph/) – A multi-node blockchain indexer and GraphQL API.
 * [nodsig](https://github.com/amenano/nodsig) - Turns your node's blocks into sealed local artifacts: chain questions become offline lookups, and every answer carries a fingerprint anyone can recompute. Python stdlib only.
+* [Bitcoin mining difficulty and network data](https://github.com/Doefin/bitcoin-mining-data) - Every difficulty adjustment since the genesis block and a daily hashrate estimate, as CSV and JSON under CC BY 4.0. Doefin Research builds them from block headers fetched over the peer-to-peer network and checks every header against the consensus rules. Python stdlib only.
 
 ## Full nodes
 * [btcd](https://github.com/btcsuite/btcd/) - Go-based full node since 2013.
