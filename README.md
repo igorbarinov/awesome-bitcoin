@@ -228,6 +228,7 @@ A curated list of bitcoin services and tools for software developers
 
 ## Course
 * [Bitcoin & Cryptocurrency](http://bitcoinbook.cs.princeton.edu/).
+* [Code Orange Dev School](https://codeorange.dev/) - Free hands-on Bitcoin developer workshops, cohorts and open-source fellowships.
 
 ## Additional Resources
 * [@lopp / Bitcoin Developers](https://twitter.com/lopp/lists/bitcoin-developers) - Software developers who have experience working on Bitcoin implementations or applications.
