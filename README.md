@@ -59,6 +59,8 @@ A curated list of bitcoin services and tools for software developers
 * [Kandle](https://github.com/Kernel-Hunter/kandle) - Open-source browser charting app for Bitcoin and other crypto, stocks and forex, with live exchange data, indicators, drawing tools, alerts, bar replay and scripted strategy backtests.
 * [Iris](https://iriscan.app/) - Bitcoin address investigation: who funded an address, its counterparties and where the coins went, including through Wasabi, Whirlpool and JoinMarket CoinJoins, with a cited source for each label.
 
+* [Bitcoin Cost Basis Calculator](https://github.com/kimoribot/bitcoin-cost-basis-calculator) - Single-file, client-side FIFO and average-cost cost-basis calculator for capital-gains reports. Paste CSV from any exchange, nothing uploads, MIT.
+
 ## Blockchain API and Web services
 * [3xpl.com](https://3xpl.com/) - Fastest ad-free universal block explorer.
 * [Bitquery.io](https://bitquery.io/) - Bitquery provides blockchain data, offering real-time streaming APIs for 40+ chains, NFT APIs, and a money flow investigation tool.
