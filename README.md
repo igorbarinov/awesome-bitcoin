@@ -156,6 +156,7 @@ A curated list of bitcoin services and tools for software developers
 * [Rust Bitcoin](https://github.com/rust-bitcoin/rust-bitcoin) - support for de/serialization, parsing and executing on data-structures and network messages.
 * [Lightning Dev Kit (LDK)](https://lightningdevkit.org/) -  Complete Lightning implementation packaged as an SDK
 * [Bithoven](https://github.com/ChrisCho-H/bithoven) -  A High-Level, Imperative Language for Bitcoin Smart Contracts, featuring an LR(1) parser with static analysis for compile-time safety.
+* [rustywallet](https://github.com/nirvagold/rustywallet) - Modular Rust Bitcoin wallet toolkit (28 crates), 21-command CLI, and non-custodial MCP server supporting BIP39/HD, descriptors, Taproot vaults, MuSig2, FROST, Silent Payments, PSBT v2, Coldcard BBQr QRs, BOLT11/12, and Electrum.
 
 ## Python Libraries
 * [BlockTrail SDK Python](https://github.com/blocktrail/blocktrail-sdk-python)
