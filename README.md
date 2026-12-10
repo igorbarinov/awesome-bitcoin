@@ -92,6 +92,7 @@ A curated list of bitcoin services and tools for software developers
 * [Coinbase](https://developers.coinbase.com)
 * [Blockchain.com](https://www.blockchain.com/api)
 * [BIP32](http://bip32.org)
+* [CoinStats](https://coinstats.app/api-docs/wallet/bitcoin) - REST API for Bitcoin wallet balances and transactions by address or xpub, ypub and zpub key.
 
 ## Open Source Wallets
 * [Blue Wallet](https://bluewallet.io/)
