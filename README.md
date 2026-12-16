@@ -228,6 +228,7 @@ A curated list of bitcoin services and tools for software developers
 
 ## Course
 * [Bitcoin & Cryptocurrency](http://bitcoinbook.cs.princeton.edu/).
+* [Bitcoin Deep Dive](https://chainhandbook.com/learn/paths/bitcoin-deep-dive/) - Free 8-lesson reading course on halvings, mining, Lightning, self-custody, BIPs and quantum risk, with a quiz after each lesson; no sign-up.
 
 ## Additional Resources
 * [@lopp / Bitcoin Developers](https://twitter.com/lopp/lists/bitcoin-developers) - Software developers who have experience working on Bitcoin implementations or applications.
