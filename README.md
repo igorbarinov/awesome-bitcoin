@@ -251,6 +251,7 @@ A curated list of bitcoin services and tools for software developers
 * [Bitcoin Institute](https://bitcoin-institute.pages.dev) - Bilingual (EN/JP) archive of Satoshi Nakamoto primary sources: forum posts, emails, and mailing-list messages, each linked to its original source.
 * [IoT Financial](https://iotfinancial.net/) - Free guides and open-formula tools for small companies holding bitcoin: allocation sizing, custody options and a treasury policy generator (UK and US).
 * [Hardware Wallet Security Incident Tracker](https://walletinsights.io/en/security-incidents/) - Dated record of hardware wallet security incidents (vulnerabilities, supply-chain tampering, vendor data breaches), each with its sources, the affected models and whether it is fixed. Open data under CC BY 4.0.
+* [Visualize Bitcoin](https://visualizebitcoin.org/) - A visual companion for learning Bitcoin: the whole system drawn as one live 3D machine running on real network data. Watch transactions wait in the mempool, miners race for the next block, difficulty adjust, the halving cut the reward and nodes check every rule, each part with a plain-language explanation. Around it, a shared world with a free 87-lesson school, the white paper with its figures, a live forum with Lightning tips and multiplayer. 14 languages, no token.
 
 ---
 
