@@ -90,6 +90,8 @@ A curated list of bitcoin services and tools for software developers
 * [Messari.io](https://messari.io/api) JSON REST API (free as well as paid) with access to market data, news, metrics, profile, etc.
 * [PreReason](https://www.prereason.com) - Financial market context for AI agents across asset classes and regions, Bitcoin among them: briefings reasoned in advance, and the dated figures behind them, over MCP and REST.
 
+* [Desk Notes](https://pautadesk.xyz/p2p-premium/) - Daily USDT P2P premium tracker for Latin American countries, free with no signup.
+
 ## Wallets API
 * [BitGo](https://developers.bitgo.com)
 * [Coinbase](https://developers.coinbase.com)
