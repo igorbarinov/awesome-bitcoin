@@ -11,6 +11,7 @@ A curated list of bitcoin services and tools for software developers
 - [Wallets API](#wallets-api)
 - [Open Source wallets](#open-source-wallets)
 - [Privacy projects](#privacy-projects)
+- [Protocols and Script patterns](#protocols-and-script-patterns)
 - [Blockchain Explorers](#blockchain-explorers)
 - [C Libraries](#c-libraries)
 - [C++ Libraries](#c-libraries-1)
@@ -109,6 +110,9 @@ A curated list of bitcoin services and tools for software developers
 ## Privacy projects
 * [Joinmarket](https://github.com/JoinMarket-Org/joinmarket-clientserver) - Decentralized CoinJoin implementation
 * [Jam](https://jamapp.org/) - User friendly frontend for Joinmarket
+
+## Protocols and Script patterns
+* [ANCHOA](https://github.com/neokamoshi/anchoa) - A coin family that lives in bare Bitcoin Script: 256 public items per input, 199/201 opcodes, 0 sigops, and spends with no signature (the scriptSig is `(wid, r, s, z)`). Python reference, Kotlin/Android wallet, a Core 32.x-faithful script interpreter, shipped vectors and a Bitcoin Core PR.
 
 ## Blockchain Explorers
 * [3xpl.com](https://3xpl.com/bitcoin) - Fastest ad-free universal block explorer.
