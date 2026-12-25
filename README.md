@@ -61,6 +61,8 @@ A curated list of bitcoin services and tools for software developers
 * [Iris](https://iriscan.app/) - Bitcoin address investigation: who funded an address, its counterparties and where the coins went, including through Wasabi, Whirlpool and JoinMarket CoinJoins, with a cited source for each label.
 * [SoloMiner](https://github.com/thesolominer/SoloMiner) - Open-source Android app for solo Bitcoin mining that checks each job's coinbase pays the user's address.
 
+* [Paykub](https://paykub.org) - Non-custodial Bitcoin & Lightning payment gateway with 0% gateway fees, REST API, and HMAC-SHA256 IPN webhooks.
+
 ## Blockchain API and Web services
 * [3xpl.com](https://3xpl.com/) - Fastest ad-free universal block explorer.
 * [Bitquery.io](https://bitquery.io/) - Bitquery provides blockchain data, offering real-time streaming APIs for 40+ chains, NFT APIs, and a money flow investigation tool.
