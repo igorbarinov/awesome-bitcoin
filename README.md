@@ -83,6 +83,7 @@ A curated list of bitcoin services and tools for software developers
 * [SatWire](https://satwire.io/) - Publish text, browser-encoded WebP images, or local SHA-256 file timestamps permanently in a Bitcoin OP_RETURN output via Lightning or on-chain, with a public REST API and no account.
 * [OnFinality](https://onfinality.io/en/networks/bitcoin) - Bitcoin RPC endpoints and API access for dApps, wallets, analytics, and backend services.
 * [Luganodes RPC](https://rpc.luganodes.com) - Bitcoin Core JSON-RPC endpoints on dedicated bare-metal infrastructure with a free tier.
+* [BlockSight.Live](https://blocksight.live/) - Real-time Bitcoin block explorer in 31 languages, with live mempool, fees and readable OP_RETURN messages.
 
 ## Market Data API
 * [CoinGapRadar](https://coingapradar.com) - Real-time crypto premium tracker across 9 countries. Monitor kimchi premium and regional price gaps. Free, no signup.
