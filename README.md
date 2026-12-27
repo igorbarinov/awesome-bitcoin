@@ -149,6 +149,7 @@ A curated list of bitcoin services and tools for software developers
 * [PHP-OP_RETURN](https://github.com/coinspark/php-OP_RETURN)
 * [BlockTrail PHP SDK](https://github.com/blocktrail/blocktrail-sdk-php)
 * [bitcoin-donations-php](https://github.com/chvaja/bitcoin-donations-php) - Self-hosted donation widget for PHP sites: next unused address from your xpub or descriptor (supports multisigs!), plus Lightning address and BOLT12 offer.
+* [Caravel Pay for WooCommerce](https://github.com/caravelpay/caravel-pay-woocommerce) - WooCommerce plugin (GPL) for a hosted checkout that takes Lightning and on-chain Bitcoin, plus cards, and pays the store in USDC on Polygon.
 
 ## Ruby Libraries
 * [Bitcoin-ruby](https://github.com/lian/bitcoin-ruby)
