@@ -60,6 +60,7 @@ A curated list of bitcoin services and tools for software developers
 * [Kandle](https://github.com/Kernel-Hunter/kandle) - Open-source browser charting app for Bitcoin and other crypto, stocks and forex, with live exchange data, indicators, drawing tools, alerts, bar replay and scripted strategy backtests.
 * [Iris](https://iriscan.app/) - Bitcoin address investigation: who funded an address, its counterparties and where the coins went, including through Wasabi, Whirlpool and JoinMarket CoinJoins, with a cited source for each label.
 * [SoloMiner](https://github.com/thesolominer/SoloMiner) - Open-source Android app for solo Bitcoin mining that checks each job's coinbase pays the user's address.
+* [Bitcoin Radar](https://bitcoinradar.app) - Free iPhone and Android Bitcoin dashboard with price, whale, mining, fee, halving, history, calculator, widget, and signal tools.
 
 ## Blockchain API and Web services
 * [3xpl.com](https://3xpl.com/) - Fastest ad-free universal block explorer.
