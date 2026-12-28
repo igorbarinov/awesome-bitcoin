@@ -144,6 +144,7 @@ A curated list of bitcoin services and tools for software developers
 * [scure-btc-signer](https://github.com/paulmillr/scure-btc-signer) — audited & minimal library for creating, signing & decoding Bitcoin transactions. With Schnorr, Taproot, UTXO & PSBT.
 * [bitcoin-sdk-js](https://github.com/ChrisCho-H/bitcoin-sdk-js) — Bitcoin TypeScript/JavaScript Library for NodeJS, Browser and Mobile. Segwit & Taproot support.
 * [toll-booth](https://github.com/forgesworn/toll-booth) - HTTP 402 payment middleware for Node.js; gates any API behind Lightning, Cashu, or stablecoin payments with five backend options.
+* [OTSkit Core](https://github.com/OTSkit/OTSkit-core) - Independent TypeScript implementation of the OpenTimestamps proof format, with no runtime dependencies. Reads, builds and verifies `.ots` proofs against Bitcoin block headers.
 
 ## PHP Libraries
 * [PHP-OP_RETURN](https://github.com/coinspark/php-OP_RETURN)
