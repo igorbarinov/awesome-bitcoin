@@ -230,6 +230,7 @@ A curated list of bitcoin services and tools for software developers
 * [Bitcoin Protocol Development Curriculum - Chaincode Labs](https://github.com/chaincodelabs/bitcoin-curriculum).
 * [Lightning Network Protocol Development Curriculum - Chaincode Labs](https://github.com/chaincodelabs/lightning-curriculum).
 * [btcinformation.org / Developer Documentation](https://btcinformation.org/en/developer-documentation) - Find useful resources, guides and reference material for developers.
+* [Auditing Bitcoin Core's BIP 460 CISA Signature Aggregation](https://hackerbane.com/research/bitcoin-core-bip460-cisa) - Technical security review of Bitcoin Core PR #36122 covering VerifyScript completion, PSBT merges, and secnonce handling.
 
 ## Course
 * [Bitcoin & Cryptocurrency](http://bitcoinbook.cs.princeton.edu/).
