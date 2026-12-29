@@ -90,6 +90,7 @@ A curated list of bitcoin services and tools for software developers
 * [CoinPaprika](https://api.coinpaprika.com) Free crypto market data API. 12,000+ coins, 350+ exchanges, tickers, OHLCV, historical prices. No API key for free tier.
 * [Messari.io](https://messari.io/api) JSON REST API (free as well as paid) with access to market data, news, metrics, profile, etc.
 * [PreReason](https://www.prereason.com) - Financial market context for AI agents across asset classes and regions, Bitcoin among them: briefings reasoned in advance, and the dated figures behind them, over MCP and REST.
+* [web3coverage](https://github.com/web3coverage/crypto-data-mcp) - Free read-only market data over MCP (plain JSON-RPC, no key): prices of the top 100 coins including BTC, Fear & Greed, news and token unlocks.
 
 ## Wallets API
 * [BitGo](https://developers.bitgo.com)
