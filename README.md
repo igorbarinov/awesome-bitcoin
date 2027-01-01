@@ -218,6 +218,7 @@ A curated list of bitcoin services and tools for software developers
 * [Bitcore Node](https://github.com/bitpay/bitcore-node) - bitcoind linked to node.js by BitPay.
 * [Bitcore](https://github.com/bitpay/bitcore) - Formerly just a Nodejs library, now a full node.
 * [Bitcoin Core](https://bitcoincore.org/) - direct descendant of the original Bitcoin implementation in C++
+* [Bitcoin 2050](https://github.com/bitcoin-2050/node) - Full node in Rust for Linux, macOS and Windows, with a wallet and block templates, under 10 GB of disk once synced.
 
 ## Read
 * [A Gentle Introduction to Bitcoin Core Development](https://medium.com/bitcoin-tech-talk/a-gentle-introduction-to-bitcoin-core-development-fdc95eaee6b8)
