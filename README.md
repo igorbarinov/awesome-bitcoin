@@ -60,6 +60,7 @@ A curated list of bitcoin services and tools for software developers
 * [Kandle](https://github.com/Kernel-Hunter/kandle) - Open-source browser charting app for Bitcoin and other crypto, stocks and forex, with live exchange data, indicators, drawing tools, alerts, bar replay and scripted strategy backtests.
 * [Iris](https://iriscan.app/) - Bitcoin address investigation: who funded an address, its counterparties and where the coins went, including through Wasabi, Whirlpool and JoinMarket CoinJoins, with a cited source for each label.
 * [SoloMiner](https://github.com/thesolominer/SoloMiner) - Open-source Android app for solo Bitcoin mining that checks each job's coinbase pays the user's address.
+* [InsideBTC](https://insidebtc.org/) - Free, zero-account Bitcoin-only on-chain analytics covering MVRV, Hash Ribbons, Power Law, Top 200 rich-list flows, corporate treasury mNAV, UTXO/CPFP tools, and a post-quantum address exposure checker (EN/DE/JA/ES).
 
 ## Blockchain API and Web services
 * [3xpl.com](https://3xpl.com/) - Fastest ad-free universal block explorer.
@@ -83,7 +84,6 @@ A curated list of bitcoin services and tools for software developers
 * [SatWire](https://satwire.io/) - Publish text, browser-encoded WebP images, or local SHA-256 file timestamps permanently in a Bitcoin OP_RETURN output via Lightning or on-chain, with a public REST API and no account.
 * [OnFinality](https://onfinality.io/en/networks/bitcoin) - Bitcoin RPC endpoints and API access for dApps, wallets, analytics, and backend services.
 * [Luganodes RPC](https://rpc.luganodes.com) - Bitcoin Core JSON-RPC endpoints on dedicated bare-metal infrastructure with a free tier.
-* [InsideBTC](https://insidebtc.org/) - Free, zero-account Bitcoin-only on-chain analytics covering MVRV, Hash Ribbons, Power Law, Top 200 rich-list flows, corporate treasury mNAV, UTXO/CPFP tools, and a post-quantum address exposure checker (EN/DE/JA/ES).
 
 ## Market Data API
 * [CoinGapRadar](https://coingapradar.com) - Real-time crypto premium tracker across 9 countries. Monitor kimchi premium and regional price gaps. Free, no signup.
